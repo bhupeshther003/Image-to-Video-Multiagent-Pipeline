@@ -1,0 +1,19 @@
+# Python 3.11+ required
+# Core LLM + agent orchestration
+langchain==0.3.7
+langchain-openai==0.2.9
+langchain-core==0.3.21
+langgraph==0.2.44
+
+# Vector store (local, no cloud account needed)
+chromadb==0.5.20
+
+# Data validation + structured outputs
+pydantic==2.9.2
+
+# Testing
+pytest==8.3.3
+pytest-mock==3.14.0
+
+# Utilities
+python-dotenv==1.0.1
