@@ -1,0 +1,23 @@
+{
+  "name": "fotoowl-remotion",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render src/index.ts MyVideo output.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.130",
+    "remotion": "4.0.130",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0",
+    "typescript": "5.3.3"
+  },
+  "remotion": {
+    "entrypoint": "src/index.ts"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "title": "A Wedding Day Remembered",
+  "total_duration_frames": 540,
+  "fps": 30,
+  "style_notes": "Warm golden tones, slow dissolves, sparse emotional captions. Each image holds for 3-4 seconds. Minimal text — one phrase per scene.",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "image_path": "img1.jpg",
+      "duration_frames": 90,
+      "caption": "The morning light",
+      "transition_in": "fade",
+      "animation": "fadeIn",
+      "notes": "Opening establishing shot — gentle fade in from black"
+    },
+    {
+      "scene_index": 1,
+      "image_path": "img3.jpg",
+      "duration_frames": 105,
+      "caption": "She said yes",
+      "transition_in": "dissolve",
+      "animation": "kenBurns",
+      "notes": "Key emotional peak — hold longer, subtle Ken Burns zoom"
+    },
+    {
+      "scene_index": 2,
+      "image_path": "img5.jpg",
+      "duration_frames": 90,
+      "caption": "A love story",
+      "transition_in": "dissolve",
+      "animation": "fadeIn",
+      "notes": "Mid-reel narrative beat"
+    },
+    {
+      "scene_index": 3,
+      "image_path": "img7.jpg",
+      "duration_frames": 90,
+      "caption": "Together, always",
+      "transition_in": "fade",
+      "animation": "fadeIn",
+      "notes": "Resolution — warm close"
+    },
+    {
+      "scene_index": 4,
+      "image_path": "img9.jpg",
+      "duration_frames": 165,
+      "caption": "",
+      "transition_in": "dissolve",
+      "animation": "zoomOut",
+      "notes": "Final image — no caption, fade to black"
+    }
+  ]
+}

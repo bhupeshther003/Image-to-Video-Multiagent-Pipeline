@@ -1,0 +1,20 @@
+# Python 3.11+ required — NO API KEY NEEDED, runs 100% locally via Ollama
+
+# Core LLM + agent orchestration
+langchain==0.3.7
+langchain-ollama==0.2.0
+langchain-core==0.3.21
+langgraph==0.2.44
+
+# Vector store (local, no cloud)
+chromadb==0.5.20
+
+# Data validation
+pydantic==2.9.2
+
+# Testing
+pytest==8.3.3
+pytest-mock==3.14.0
+
+# Utilities
+python-dotenv==1.0.1
